@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/favicon.ico">
+</head>
+<body>
+    <div class="card">
+        <h1 class="card__title">Weather App</h1>
+        <p class="card__date">Today, <span id="date"></span></p>
+        <search class="card__search">
+            <input type="text" class="card__input" placeholder="Enter city name">
+            <button id="searchBtn" class="card__btn">
+                <img class="card__button-img" src="img/lupa.svg" alt="">
+            </button>
+        </search>
+    <div class="card__inner">
+        <div class="card__weather">
+            <h2 class="card__title card__title-city"></h2>
+            <section class="card__actually-weather">
+                <h3 class="card__title card__title-temp"></h3>
+                <img src="img/sun.svg" class="card__weather-icon" alt="icon">
+            </section>
+        </div>
+        <div class="card__details">
+            <div class="card__colomns">
+                <p class="card__wind">Wind</p>
+                <p><span class="card__wind-speed">15</span> m/s</p>
+            </div>
+            <div class="card__colomns">
+                <p class="card__hum">Hum</p>
+                <p><span class="card__hum-persent">89</span> %</p>
+            </div>
+        </div>
+        </div>
+    </div> 
+<script src="logic.js"></script>
+</body>
+</html>
